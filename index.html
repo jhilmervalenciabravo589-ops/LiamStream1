@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Venta de cuentas y servicios de streaming premium a los mejores precios.">
+    <title>LiamStream | Tus Servicios Favoritos</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="prueba.css">
+    <style>
+        .platform-img-clickable {
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .platform-img-clickable:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top" aria-label="Navegación principal">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fa-solid fa-play me-2"></i>LiamStream
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#plataformas">Plataformas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#precios">Planes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <button class="btn btn-gradient w-100" type="button" data-bs-toggle="offcanvas"
+                            data-bs-target="#cartOffcanvas">
+                            <i class="fa-solid fa-cart-shopping"></i> <span id="cart-count"
+                                class="badge bg-light text-dark ms-1">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero-section"
+        style="background-image: url('images/hero.png'); background-size: cover; background-position: center; min-height: 100vh; position: relative; color: white;">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content text-center text-lg-start">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h1 class="hero-title">El mejor entretenimiento,<br><span>en un solo lugar.</span></h1>
+                    <p class="hero-subtitle">Accede a las mejores plataformas de streaming a precios increíbles.
+                        Netflix, Disney+,
+                        Spotify y más. Activación inmediata y soporte 24/7.</p>
+                    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-lg-start">
+                        <a href="#precios" class="btn btn-gradient">Ver Planes <i
+                                class="fa-solid fa-arrow-right ms-2"></i></a>
+                        <a href="#plataformas" class="btn btn-outline-glass">Explorar Catálogo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Plataformas Section -->
+        <section id="plataformas" class="py-5" aria-labelledby="plataformas-title">
+            <div class="container py-5">
+                <div class="text-center mb-5">
+                    <h2 id="plataformas-title" class="fw-bold mb-3">Plataformas Disponibles</h2>
+                    <p class="text-muted">Disfruta de películas, series y música sin límites.</p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Tarjeta 1 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="glass-panel p-4 text-center h-100 position-relative">
+                            <span class="badge bg-primary position-absolute top-0 end-0 m-3 fs-6">S/ 15</span>
+                            <img src="images/netflix.png" alt="Netflix"
+                                class="img-fluid mb-3 rounded platform-img-clickable"
+                                style="max-height: 150px; object-fit: cover; width: 100%;" data-bs-toggle="modal"
+                                data-bs-target="#imageModal" data-name="Netflix" data-price="15"
+                                data-img="images/netflix.png"
+                                data-desc="Cuentas completas y perfiles individuales. 4K Ultra HD.">
+                            <h3 class="h4 fw-bold mt-3">Netflix</h3>
+                            <p class="text-muted small">Cuentas completas y perfiles individuales. 4K Ultra HD.</p>
+                            <button class="btn btn-sm btn-outline-light w-100 mt-2 add-to-cart" data-name="Netflix"
+                                data-price="15">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                    <!-- Tarjeta 2 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="glass-panel p-4 text-center h-100 position-relative">
+                            <span class="badge bg-primary position-absolute top-0 end-0 m-3 fs-6">S/ 5</span>
+                            <img src="images/prime.png" alt="Prime Video"
+                                class="img-fluid mb-3 rounded platform-img-clickable"
+                                style="max-height: 150px; object-fit: cover; width: 100%;" data-bs-toggle="modal"
+                                data-bs-target="#imageModal" data-name="Prime Video" data-price="5"
+                                data-img="images/prime.png" data-desc="Series originales y envíos gratis en la tienda.">
+                            <h3 class="h4 fw-bold mt-3">Prime Video</h3>
+                            <p class="text-muted small">Series originales y envíos gratis en la tienda.</p>
+                            <button class="btn btn-sm btn-outline-light w-100 mt-2 add-to-cart" data-name="Prime Video"
+                                data-price="5">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                    <!-- Tarjeta 3 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="glass-panel p-4 text-center h-100 position-relative">
+                            <span class="badge bg-primary position-absolute top-0 end-0 m-3 fs-6">S/ 12</span>
+                            <img src="images/spotify.png" alt="Spotify Premium"
+                                class="img-fluid mb-3 rounded platform-img-clickable"
+                                style="max-height: 150px; object-fit: cover; width: 100%;" data-bs-toggle="modal"
+                                data-bs-target="#imageModal" data-name="Spotify Premium" data-price="12"
+                                data-img="images/spotify.png" data-desc="Música sin anuncios y modo offline ilimitado.">
+                            <h3 class="h4 fw-bold mt-3">Spotify Premium</h3>
+                            <p class="text-muted small">Música sin anuncios y modo offline ilimitado.</p>
+                            <button class="btn btn-sm btn-outline-light w-100 mt-2 add-to-cart"
+                                data-name="Spotify Premium" data-price="12">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                    <!-- Tarjeta 4 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="glass-panel p-4 text-center h-100 position-relative">
+                            <span class="badge bg-primary position-absolute top-0 end-0 m-3 fs-6">S/ 10</span>
+                            <img src="images/disney.png" alt="Disney+"
+                                class="img-fluid mb-3 rounded platform-img-clickable"
+                                style="max-height: 150px; object-fit: cover; width: 100%;" data-bs-toggle="modal"
+                                data-bs-target="#imageModal" data-name="Disney+" data-price="10"
+                                data-img="images/disney.png"
+                                data-desc="Toda la magia de Disney, Marvel, Star Wars y más.">
+                            <h3 class="h4 fw-bold mt-3">Disney+</h3>
+                            <p class="text-muted small">Toda la magia de Disney, Marvel, Star Wars y más.</p>
+                            <button class="btn btn-sm btn-outline-light w-100 mt-2 add-to-cart" data-name="Disney+"
+                                data-price="10">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About/Video Section -->
+        <section id="nosotros" class="py-5" aria-labelledby="nosotros-title">
+            <div class="container py-5">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <h2 id="nosotros-title" class="fw-bold mb-4">La Nueva Era del Entretenimiento</h2>
+                        <p class="text-muted mb-4" style="font-size: 1.1rem; line-height: 1.6;">
+                            En <strong>StreamHub</strong>, creemos que acceder a tu contenido favorito debería ser
+                            fácil, rápido y sin complicaciones. Hemos revolucionado la forma en que gestionas y
+                            disfrutas de tus suscripciones digitales premium, reuniendo lo mejor del cine, las series y
+                            la música en un solo lugar.
+                        </p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-3 d-flex align-items-start">
+                                <i class="fa-solid fa-bolt text-primary fs-4 me-3 mt-1"
+                                    style="color: #0d6efd !important;"></i>
+                                <div>
+                                    <h4 class="h5 fw-bold mb-1">Activación Instantánea</h4>
+                                    <p class="text-muted small mb-0">No más esperas prolongadas. Tu cuenta estará lista
+                                        en segundos inmediatamente después de confirmar tu pago. Empieza a ver tu
+                                        contenido sin demoras.</p>
+                                </div>
+                            </li>
+                            <li class="mb-3 d-flex align-items-start">
+                                <i class="fa-solid fa-headset text-primary fs-4 me-3 mt-1"
+                                    style="color: #0d6efd !important;"></i>
+                                <div>
+                                    <h4 class="h5 fw-bold mb-1">Soporte Técnico 24/7</h4>
+                                    <p class="text-muted small mb-0">Nuestro equipo de expertos está siempre disponible,
+                                        los 7 días de la semana, para resolver cualquier inconveniente o duda que puedas
+                                        tener.</p>
+                                </div>
+                            </li>
+                            <li class="mb-3 d-flex align-items-start">
+                                <i class="fa-solid fa-shield-halved text-primary fs-4 me-3 mt-1"
+                                    style="color: #0d6efd !important;"></i>
+                                <div>
+                                    <h4 class="h5 fw-bold mb-1">Garantía Total y Seguridad</h4>
+                                    <p class="text-muted small mb-0">Ofrecemos cuentas 100% legales, privadas y estables
+                                        durante todo el tiempo contratado. Tu seguridad y satisfacción son nuestra
+                                        máxima prioridad.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="glass-panel p-2 rounded-4 overflow-hidden shadow-lg"
+                            style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1);">
+                            <div class="ratio ratio-16x9 rounded-3 overflow-hidden">
+                                <video autoplay loop muted playsinline class="w-100 h-100" style="object-fit: cover;">
+                                    <source src="images/ventasia.mp4" type="video/mp4">
+                                    Tu navegador no soporta el elemento de video.
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Precios Section -->
+        <section id="precios" class="py-5 bg-dark" aria-labelledby="precios-title">
+            <div class="container py-5">
+                <div class="text-center mb-5">
+                    <h2 id="precios-title" class="fw-bold mb-3">Combos y Promociones</h2>
+                    <p class="text-muted">Ahorra más combinando tus plataformas favoritas.</p>
+                </div>
+
+                <div class="row g-4 justify-content-center">
+                    <!-- Combo 1 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="glass-panel pricing-card h-100">
+                            <h3 class="h4">Combo Películas</h3>
+                            <div class="price-value">
+                                <span class="price-currency">S/</span>18<span class="price-period">/mes</span>
+                            </div>
+                            <ul class="pricing-features">
+                                <li><i class="fa-solid fa-check text-success"></i> Netflix (1 Pantalla)</li>
+                                <li><i class="fa-solid fa-check text-success"></i> Prime Video (1 Pantalla)</li>
+                                <li><i class="fa-solid fa-check text-success"></i> Calidad 4K Ultra HD</li>
+                                <li><i class="fa-solid fa-tag text-warning"></i> Ahorras S/ 2</li>
+                            </ul>
+                            <button class="btn btn-outline-glass w-100 mt-auto add-to-cart" data-name="Combo Películas"
+                                data-price="18">Agregar al Carrito</button>
+                        </div>
+                    </div>
+
+                    <!-- Combo 2 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="glass-panel pricing-card popular h-100">
+                            <div class="popular-badge">Más Popular</div>
+                            <h3 class="h4">Combo Familiar</h3>
+                            <div class="price-value">
+                                <span class="price-currency">S/</span>25<span class="price-period">/mes</span>
+                            </div>
+                            <ul class="pricing-features">
+                                <li><i class="fa-solid fa-check text-success"></i> Netflix (1 Pantalla)</li>
+                                <li><i class="fa-solid fa-check text-success"></i> Disney+ (1 Pantalla)</li>
+                                <li><i class="fa-solid fa-check text-success"></i> Prime Video (1 Pantalla)</li>
+                                <li><i class="fa-solid fa-tag text-warning"></i> Ahorras S/ 5</li>
+                            </ul>
+                            <button class="btn btn-gradient w-100 mt-auto add-to-cart" data-name="Combo Familiar"
+                                data-price="25">Agregar al Carrito</button>
+                        </div>
+                    </div>
+
+                    <!-- Combo 3 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="glass-panel pricing-card h-100">
+                            <h3 class="h4">Combo Total</h3>
+                            <div class="price-value">
+                                <span class="price-currency">S/</span>35<span class="price-period">/mes</span>
+                            </div>
+                            <ul class="pricing-features">
+                                <li><i class="fa-solid fa-check text-success"></i> Netflix, Disney+, Prime, Spotify</li>
+                                <li><i class="fa-solid fa-check text-success"></i> Todo el entretenimiento en 1 pago
+                                </li>
+                                <li><i class="fa-solid fa-check text-success"></i> Soporte VIP 24/7</li>
+                                <li><i class="fa-solid fa-tag text-warning"></i> Ahorras S/ 7</li>
+                            </ul>
+                            <button class="btn btn-outline-glass w-100 mt-auto add-to-cart" data-name="Combo Total"
+                                data-price="35">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <a class="navbar-brand d-block mb-3" href="#">
+                        <i class="fa-solid fa-play me-2"></i>LiamStream
+                    </a>
+                    <p class="text-muted small">Llevando el mejor entretenimiento directamente a tu pantalla con los
+                        precios más
+                        competitivos del mercado.</p>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h4 class="h6 text-white mb-3">Enlaces</h4>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="#inicio" class="text-muted text-decoration-none">Inicio</a></li>
+                        <li class="mb-2"><a href="#plataformas" class="text-muted text-decoration-none">Plataformas</a>
+                        </li>
+                        <li class="mb-2"><a href="#precios" class="text-muted text-decoration-none">Planes</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h4 class="h6 text-white mb-3">Soporte</h4>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">FAQ</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Términos de Servicio</a>
+                        </li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Política de Privacidad</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h4 class="h6 text-white mb-3">Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5 pt-4 border-top border-secondary">
+                <p class="text-muted small mb-0">&copy; 2026 LiamStream. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Image Modal -->
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-dark text-light border-secondary">
+                <div class="modal-header border-bottom border-secondary">
+                    <h5 class="modal-title fw-bold" id="modalTitle">Detalle</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body text-center p-0">
+                    <img src="" id="modalImg" class="img-fluid w-100" style="max-height: 300px; object-fit: cover;">
+                    <div class="p-4">
+                        <p id="modalDesc" class="text-muted"></p>
+                        <h4 class="fw-bold text-primary mb-3">S/ <span id="modalPrice"></span></h4>
+                        <button class="btn btn-gradient w-100 py-2 fw-bold add-to-cart" id="modalAddToCart"
+                            data-bs-dismiss="modal">
+                            <i class="fa-solid fa-cart-plus me-2"></i>Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Offcanvas -->
+    <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="cartOffcanvas"
+        aria-labelledby="cartOffcanvasLabel">
+        <div class="offcanvas-header border-bottom border-secondary">
+            <h5 class="offcanvas-title fw-bold" id="cartOffcanvasLabel"><i class="fa-solid fa-cart-shopping me-2"></i>Tu
+                Carrito</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                aria-label="Cerrar"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <div id="cart-items" class="flex-grow-1 overflow-auto">
+                <p class="text-muted text-center mt-5">Tu carrito está vacío.</p>
+            </div>
+            <div class="mt-auto border-top border-secondary pt-3">
+                <div class="d-flex justify-content-between mb-3">
+                    <span class="fw-bold">Total:</span>
+                    <span class="fw-bold fs-5 text-primary">S/ <span id="cart-total">0</span></span>
+                </div>
+                <button id="checkout-btn" class="btn btn-success w-100 fw-bold py-2" disabled>
+                    <i class="fa-brands fa-whatsapp me-2 fs-5 align-middle"></i> Comprar por WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script de Carrito -->
+    <script>
+        const cart = [];
+        const cartCount = document.getElementById('cart-count');
+        const cartItemsContainer = document.getElementById('cart-items');
+        const cartTotal = document.getElementById('cart-total');
+        const checkoutBtn = document.getElementById('checkout-btn');
+
+        document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', () => {
+                const name = button.getAttribute('data-name');
+                const price = parseFloat(button.getAttribute('data-price'));
+
+                const existingItem = cart.find(item => item.name === name);
+                if (existingItem) {
+                    existingItem.quantity += 1;
+                } else {
+                    cart.push({ name, price, quantity: 1 });
+                }
+
+                updateCart();
+                // Mostrar el carrito al agregar
+                const offcanvasElement = document.getElementById('cartOffcanvas');
+                const offcanvas = bootstrap.Offcanvas.getInstance(offcanvasElement) || new bootstrap.Offcanvas(offcanvasElement);
+                offcanvas.show();
+            });
+        });
+
+        function updateCart() {
+            let total = 0;
+            let totalItems = 0;
+            cartItemsContainer.innerHTML = '';
+
+            if (cart.length === 0) {
+                cartItemsContainer.innerHTML = '<p class="text-muted text-center mt-5">Tu carrito está vacío.</p>';
+                checkoutBtn.disabled = true;
+            } else {
+                checkoutBtn.disabled = false;
+                cart.forEach((item, index) => {
+                    total += item.price * item.quantity;
+                    totalItems += item.quantity;
+
+                    cartItemsContainer.innerHTML += `
+                        <div class="d-flex justify-content-between align-items-center mb-3 bg-secondary bg-opacity-25 p-2 rounded border border-secondary">
+                            <div>
+                                <h6 class="mb-0 fw-bold">${item.name}</h6>
+                                <small class="text-muted">S/ ${item.price} x ${item.quantity}</small>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <span class="fw-bold me-3">S/ ${item.price * item.quantity}</span>
+                                <button class="btn btn-sm btn-outline-danger border-0" onclick="removeFromCart(${index})"><i class="fa-solid fa-trash"></i></button>
+                            </div>
+                        </div>
+                    `;
+                });
+            }
+
+            cartCount.textContent = totalItems;
+            cartTotal.textContent = total;
+        }
+
+        window.removeFromCart = function (index) {
+            cart.splice(index, 1);
+            updateCart();
+        }
+
+        const imageModal = document.getElementById('imageModal');
+        if (imageModal) {
+            imageModal.addEventListener('show.bs.modal', event => {
+                const trigger = event.relatedTarget;
+                const name = trigger.getAttribute('data-name');
+                const price = trigger.getAttribute('data-price');
+                const img = trigger.getAttribute('data-img');
+                const desc = trigger.getAttribute('data-desc');
+
+                document.getElementById('modalTitle').textContent = name;
+                document.getElementById('modalImg').src = img;
+                document.getElementById('modalDesc').textContent = desc;
+                document.getElementById('modalPrice').textContent = price;
+
+                const addToCartBtn = document.getElementById('modalAddToCart');
+                addToCartBtn.setAttribute('data-name', name);
+                addToCartBtn.setAttribute('data-price', price);
+            });
+        }
+
+        checkoutBtn.addEventListener('click', () => {
+            let message = "¡Hola! 👋 Muchas gracias por su excelente servicio. 🙏 Quiero comprar lo siguiente en LiamStream:%0A%0A";
+            let total = 0;
+
+            cart.forEach(item => {
+                message += `✨ ${item.quantity}x ${item.name} (S/ ${item.price * item.quantity})%0A`;
+                total += item.price * item.quantity;
+            });
+
+            message += `%0A*Total a pagar: S/ ${total}* 💵%0A%0A¡Muchas gracias de antemano! 😊🙌`;
+
+            const whatsappNumber = "51912540330";
+            window.open(`https://wa.me/${whatsappNumber}?text=${message}`, '_blank');
+        });
+    </script>
+</body>
+
+</html>
